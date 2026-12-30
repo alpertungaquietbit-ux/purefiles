@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PureFiles</string>
+    <string name="studio_name">QuietBit Studio</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_files">Dosyalar</string>
+    <string name="nav_tools">Ağ &amp; Araçlar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Permission Screen -->
+    <string name="perm_title">Yerel Dosya Erişimi Gerekli</string>
+    <string name="perm_description">PureFiles reklam veya izleyici olmadan cihazınızda %%100 çevrimdışı çalışır. Klasörleri gezmek, ZIP/RAR/7z arşivlerini açmak ve yerel Wi-Fi üzerinden dosya paylaşmak için depolama izni verin.</string>
+    <string name="perm_privacy_note">Dosyalarınız, siz yerel ağda paylaşmadığınız sürece cihazınızdan asla dışarı çıkmaz.</string>
+    <string name="perm_grant_button">Depolama İzni Ver</string>
+    <string name="perm_use_sandbox_button">Uygulama Klasöründe Devam Et</string>
+
+    <!-- Categories -->
+    <string name="cat_downloads">İndirilenler</string>
+    <string name="cat_images">Görseller</string>
+    <string name="cat_videos">Videolar</string>
+    <string name="cat_audio">Sesler</string>
+    <string name="cat_documents">Belgeler</string>
+    <string name="cat_apks">APK\'lar</string>
+    <string name="cat_archives">Arşivler</string>
+    <string name="cat_favorites">Favoriler</string>
+    <string name="cat_recent">Son Erişilenler</string>
+
+    <!-- Files Screen -->
+    <string name="storage_summary_title">Cihaz Depolama Alanı</string>
+    <string name="storage_used_format">%2$s içinden %1$s kullanıldı (%3$s boş)</string>
+    <string name="search_hint">Dosya ve klasör ara…</string>
+    <string name="empty_folder_title">Burada dosya yok</string>
+    <string name="empty_folder_subtitle">Bu klasör boş veya aramanızla eşleşen öğe bulunamadı.</string>
+    <string name="root_storage">Dahili Depolama</string>
+
+    <!-- File Actions -->
+    <string name="action_copy">Kopyala</string>
+    <string name="action_move">Taşı</string>
+    <string name="action_paste_here">Buraya Yapıştır</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_confirm">Onayla</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_rename">Yeniden Adlandır</string>
+    <string name="action_batch_rename">Toplu Adlandır</string>
+    <string name="action_new_folder">Yeni Klasör</string>
+    <string name="action_archive">Arşivle</string>
+    <string name="action_extract">Çıkart</string>
+    <string name="action_extract_all">Tümünü Çıkart</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_open">Aç</string>
+    <string name="action_favorite">Favorilere Ekle</string>
+    <string name="action_select_all">Tümünü Seç</string>
+    <string name="action_sort">Sırala</string>
+    <string name="action_view_grid">Izgara Görünümü</string>
+    <string name="action_toggle_hidden">Gizli Dosyaları Göster</string>
+
+    <!-- Sort Options -->
+    <string name="sort_name">İsim</string>
+    <string name="sort_date">Tarih</string>
+    <string name="sort_size">Boyut</string>
+    <string name="sort_type">Tür</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_new_folder_title">Yeni Klasör Oluştur</string>
+    <string name="dialog_folder_name_label">Klasör adı</string>
+    <string name="dialog_rename_title">Öğeyi Yeniden Adlandır</string>
+    <string name="dialog_new_name_label">Yeni ad</string>
+    <string name="dialog_delete_title">Seçili Öğeler Silinsin mi?</string>
+
+    <!-- Archive & Encryption -->
+    <string name="archive_viewer_title">Arşiv Gezgini</string>
+    <string name="archive_create_title">Arşiv Oluştur</string>
+    <string name="archive_name_label">Arşiv dosya adı</string>
+    <string name="archive_format_label">Biçim</string>
+    <string name="archive_level_label">Sıkıştırma Seviyesi</string>
+    <string name="archive_level_fast">Hızlı</string>
+    <string name="archive_level_normal">Dengeli</string>
+    <string name="archive_level_ultra">Maksimum</string>
+    <string name="archive_encrypt_aes">AES-256 Parola Koruması (Pro)</string>
+    <string name="archive_password_label">Arşiv Parolası</string>
+    <string name="archive_password_prompt_title">Şifreli Arşiv</string>
+    <string name="archive_password_prompt_desc">Bu arşivi açmak veya çıkartmak için parolayı girin.</string>
+    <string name="archive_encrypted_badge">Şifreli</string>
+
+    <!-- Network & Tools Screen -->
+    <string name="tools_lan_title">Wi-Fi HTTP Paylaşım Sunucusu</string>
+    <string name="tools_lan_subtitle">Aynı Wi-Fi ağındaki herhangi bir tarayıcıyla doğrudan dosya alışverişi yapın.</string>
+    <string name="tools_lan_pin_label">İsteğe Bağlı PIN (4–8 hane)</string>
+    <string name="tools_lan_start">Wi-Fi Sunucusunu Başlat</string>
+    <string name="tools_lan_stop">Sunucuyu Durdur</string>
+    <string name="tools_lan_running_at">Aktif Adres: %1$s</string>
+    <string name="tools_lan_pin_active">PIN Korumalı: %1$s</string>
+    <string name="tools_lan_scan_qr">QR kodu tarayın veya adresi bilgisayar tarayıcınıza yazın</string>
+
+    <string name="tools_analyzer_card_title">Depolama Analizi</string>
+    <string name="tools_analyzer_card_desc">En büyük dosyaları, kategori dağılımını inceleyin ve boş klasörleri temizleyin.</string>
+    <string name="tools_analyzer_open">Depolamayı Analiz Et</string>
+
+    <string name="tools_batch_rename_title">Toplu Yeniden Adlandırma (Pro)</string>
+    <string name="tools_batch_rename_desc">Önek, sonek, metin değiştirme ve otomatik numaralandırma şablonları uygulayın.</string>
+    <string name="batch_prefix_label">Önek</string>
+    <string name="batch_suffix_label">Sonek</string>
+    <string name="batch_find_label">Aranacak metin</string>
+    <string name="batch_replace_label">Yeni metin</string>
+    <string name="batch_numbering_toggle">Sıralı numara ekle (01, 02…)</string>
+    <string name="batch_start_index_label">Başlangıç numarası</string>
+    <string name="batch_preview_label">Önizleme: %1$s</string>
+
+    <!-- Remote SMB / WebDAV Profiles -->
+    <string name="tools_remote_title">LAN / NAS Bağlantıları (Pro)</string>
+    <string name="tools_remote_desc">Yerel ağınızdaki SMB (Windows/NAS) veya WebDAV klasörlerine bağlanın.</string>
+    <string name="tools_remote_add">Bağlantı Ekle</string>
+    <string name="tools_remote_empty">Henüz kayıtlı SMB veya WebDAV profili yok.</string>
+    <string name="remote_display_name">Profil Adı</string>
+    <string name="remote_host">Sunucu / IP veya URL</string>
+    <string name="remote_port">Port</string>
+    <string name="remote_share_path">Paylaşım / Kök Yol</string>
+    <string name="remote_username">Kullanıcı Adı (isteğe bağlı)</string>
+    <string name="remote_password">Parola (isteğe bağlı)</string>
+
+    <!-- Storage Analyzer Screen -->
+    <string name="analyzer_title">Depolama Analizi</string>
+    <string name="analyzer_largest_files">En Büyük Dosyalar</string>
+    <string name="analyzer_clean_empty_folders">Boş Klasörleri Temizle</string>
+    <string name="analyzer_no_empty_folders">Boş klasör bulunamadı.</string>
+    <string name="analyzer_scanning">Depolama taranıyor…</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_appearance">Görünüm ve Davranış</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Sistem Varsayılanı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_oled">Gerçek OLED Siyah (Pro)</string>
+    <string name="settings_language">Dil</string>
+    <string name="lang_system">Sistem</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="lang_en">English</string>
+    <string name="settings_default_grid">Varsayılan Izgara Görünümü</string>
+    <string name="settings_show_hidden">Gizli Dosyaları Göster (.nokta)</string>
+    <string name="settings_alt_icon">Gece Yarısı Uygulama İkonu (Pro)</string>
+
+    <!-- Pro & Privacy -->
+    <string name="pro_card_title">PureFiles Pro — Tek Seferlik Kilit Açma</string>
+    <string name="pro_card_unlocked">PureFiles Pro Aktif — Teşekkürler!</string>
+    <string name="pro_card_desc">SMB/WebDAV NAS bağlantıları, AES-256 şifreli ZIP oluşturma, Toplu Yeniden Adlandırma, Gerçek OLED Siyah tema ve alternatif uygulama ikonunu açın. Ömür boyu geçerli, abonelik yok.</string>
+    <string name="pro_unlock_button">Pro\'yu Aç (%1$s)</string>
+    <string name="pro_restore_button">Satın Alımı Geri Yükle</string>
+    <string name="pro_tip_button">Geliştiriciye Kahve Ismarla (%1$s)</string>
+    <string name="pro_required_message">Bu özellik PureFiles Pro gerektirir (Ayarlar ekranından tek seferlik açılabilir).</string>
+
+    <string name="privacy_pledge_title">QuietBit Gizlilik Sözü</string>
+    <string name="privacy_pledge_body">Sıfır reklam. Sıfır analitik SDK\'sı. Sıfır bulut takibi. Sahte virüs veya RAM temizleme uyarısı yok. Dosyalarınız yalnızca cihazınızda ve yerel ağınızda kalır.</string>
+
+    <!-- Progress & Service -->
+    <string name="service_channel_name">Dosya ve Yerel Ağ İşlemleri</string>
+    <string name="service_running_operation">Dosyalar işleniyor…</string>
+    <string name="service_lan_active">PureFiles Wi-Fi paylaşım sunucusu aktif</string>
+    <string name="progress_percent_format">%%%1$d — %2$s</string>
+</resources>

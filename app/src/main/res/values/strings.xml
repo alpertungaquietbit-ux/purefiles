@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PureFiles</string>
+    <string name="studio_name">QuietBit Studio</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_files">Files</string>
+    <string name="nav_tools">Network &amp; Tools</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Permission Screen -->
+    <string name="perm_title">Local File Access Required</string>
+    <string name="perm_description">PureFiles operates 100%% offline on your device without ads or trackers. To browse folders, extract ZIP/RAR/7z archives, and transfer files over your local Wi-Fi, please grant storage access.</string>
+    <string name="perm_privacy_note">Your files never leave your device unless you explicitly share them on your local network.</string>
+    <string name="perm_grant_button">Grant Storage Access</string>
+    <string name="perm_use_sandbox_button">Continue in App Folder</string>
+
+    <!-- Categories -->
+    <string name="cat_downloads">Downloads</string>
+    <string name="cat_images">Images</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_apks">APKs</string>
+    <string name="cat_archives">Archives</string>
+    <string name="cat_favorites">Favorites</string>
+    <string name="cat_recent">Recent</string>
+
+    <!-- Files Screen -->
+    <string name="storage_summary_title">Device Storage</string>
+    <string name="storage_used_format">%1$s used of %2$s (%3$s free)</string>
+    <string name="search_hint">Search files and folders…</string>
+    <string name="empty_folder_title">No files here</string>
+    <string name="empty_folder_subtitle">This folder is empty or no items match your filter.</string>
+    <string name="root_storage">Internal Storage</string>
+
+    <!-- File Actions -->
+    <string name="action_copy">Copy</string>
+    <string name="action_move">Move</string>
+    <string name="action_paste_here">Paste Here</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_batch_rename">Batch Rename</string>
+    <string name="action_new_folder">New Folder</string>
+    <string name="action_archive">Compress</string>
+    <string name="action_extract">Extract</string>
+    <string name="action_extract_all">Extract All</string>
+    <string name="action_share">Share</string>
+    <string name="action_open">Open</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_view_grid">Grid View</string>
+    <string name="action_toggle_hidden">Show Hidden Files</string>
+
+    <!-- Sort Options -->
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_type">Type</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_new_folder_title">Create New Folder</string>
+    <string name="dialog_folder_name_label">Folder name</string>
+    <string name="dialog_rename_title">Rename Item</string>
+    <string name="dialog_new_name_label">New name</string>
+    <string name="dialog_delete_title">Delete Selected Items?</string>
+
+    <!-- Archive & Encryption -->
+    <string name="archive_viewer_title">Archive Explorer</string>
+    <string name="archive_create_title">Create Archive</string>
+    <string name="archive_name_label">Archive file name</string>
+    <string name="archive_format_label">Format</string>
+    <string name="archive_level_label">Compression Level</string>
+    <string name="archive_level_fast">Fast</string>
+    <string name="archive_level_normal">Balanced</string>
+    <string name="archive_level_ultra">Ultra</string>
+    <string name="archive_encrypt_aes">AES-256 Password Protection (Pro)</string>
+    <string name="archive_password_label">Archive Password</string>
+    <string name="archive_password_prompt_title">Encrypted Archive</string>
+    <string name="archive_password_prompt_desc">Enter the password to open or extract this archive.</string>
+    <string name="archive_encrypted_badge">Encrypted</string>
+
+    <!-- Network & Tools Screen -->
+    <string name="tools_lan_title">Wi-Fi HTTP Drop Server</string>
+    <string name="tools_lan_subtitle">Share files directly with any browser on the same Wi-Fi network.</string>
+    <string name="tools_lan_pin_label">Optional PIN (4–8 digits)</string>
+    <string name="tools_lan_start">Start Wi-Fi Server</string>
+    <string name="tools_lan_stop">Stop Server</string>
+    <string name="tools_lan_running_at">Active at %1$s</string>
+    <string name="tools_lan_pin_active">PIN Protected: %1$s</string>
+    <string name="tools_lan_scan_qr">Scan QR code or type URL in your PC browser</string>
+
+    <string name="tools_analyzer_card_title">Storage Analyzer</string>
+    <string name="tools_analyzer_card_desc">Inspect largest files, category breakdown, and clean empty folders.</string>
+    <string name="tools_analyzer_open">Analyze Storage</string>
+
+    <string name="tools_batch_rename_title">Batch Rename (Pro)</string>
+    <string name="tools_batch_rename_desc">Apply prefix, suffix, text replacement, and numbering templates.</string>
+    <string name="batch_prefix_label">Prefix</string>
+    <string name="batch_suffix_label">Suffix</string>
+    <string name="batch_find_label">Find text</string>
+    <string name="batch_replace_label">Replace with</string>
+    <string name="batch_numbering_toggle">Add sequential numbering (01, 02…)</string>
+    <string name="batch_start_index_label">Start number</string>
+    <string name="batch_preview_label">Preview: %1$s</string>
+
+    <!-- Remote SMB / WebDAV Profiles -->
+    <string name="tools_remote_title">LAN / NAS Connections (Pro)</string>
+    <string name="tools_remote_desc">Connect to SMB (Windows/NAS) or WebDAV folders on your local network.</string>
+    <string name="tools_remote_add">Add Connection</string>
+    <string name="tools_remote_empty">No saved SMB or WebDAV profiles yet.</string>
+    <string name="remote_display_name">Profile Name</string>
+    <string name="remote_host">Host / IP or URL</string>
+    <string name="remote_port">Port</string>
+    <string name="remote_share_path">Share / Base Path</string>
+    <string name="remote_username">Username (optional)</string>
+    <string name="remote_password">Password (optional)</string>
+
+    <!-- Storage Analyzer Screen -->
+    <string name="analyzer_title">Storage Analyzer</string>
+    <string name="analyzer_largest_files">Largest Files</string>
+    <string name="analyzer_clean_empty_folders">Remove Empty Folders</string>
+    <string name="analyzer_no_empty_folders">No empty folders found.</string>
+    <string name="analyzer_scanning">Scanning storage…</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_appearance">Appearance &amp; Behavior</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_oled">True OLED Black (Pro)</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="lang_en">English</string>
+    <string name="settings_default_grid">Default Grid View</string>
+    <string name="settings_show_hidden">Show Hidden Files (.dot)</string>
+    <string name="settings_alt_icon">Midnight App Icon (Pro)</string>
+
+    <!-- Pro & Privacy -->
+    <string name="pro_card_title">PureFiles Pro — One-Time Unlock</string>
+    <string name="pro_card_unlocked">PureFiles Pro Active — Thank you!</string>
+    <string name="pro_card_desc">Unlock SMB/WebDAV NAS shares, AES-256 encrypted ZIP creation, Batch Rename, True OLED Black theme, and Midnight icon. Lifetime unlock, no subscriptions.</string>
+    <string name="pro_unlock_button">Unlock Pro (%1$s)</string>
+    <string name="pro_restore_button">Restore Purchase</string>
+    <string name="pro_tip_button">Buy Developer a Coffee (%1$s)</string>
+    <string name="pro_required_message">This feature requires PureFiles Pro (one-time lifetime unlock in Settings).</string>
+
+    <string name="privacy_pledge_title">QuietBit Privacy Pledge</string>
+    <string name="privacy_pledge_body">Zero ads. Zero analytics SDKs. Zero cloud tracking. No fake virus or RAM cleaner alerts. Your files stay strictly on your device and local LAN.</string>
+
+    <!-- Progress & Service -->
+    <string name="service_channel_name">File &amp; LAN Operations</string>
+    <string name="service_running_operation">Processing files…</string>
+    <string name="service_lan_active">PureFiles Wi-Fi Drop server is active</string>
+    <string name="progress_percent_format">%1$d%% — %2$s</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d seçildi</item>
+        <item quantity="other">%1$d seçildi</item>
+    </plurals>
+    <plurals name="items_count">
+        <item quantity="one">%1$d öğe</item>
+        <item quantity="other">%1$d öğe</item>
+    </plurals>
+    <plurals name="dialog_delete_message">
+        <item quantity="one">%1$d öğeyi kalıcı olarak silmek istediğinize emin misiniz?</item>
+        <item quantity="other">%1$d öğeyi kalıcı olarak silmek istediğinize emin misiniz?</item>
+    </plurals>
+    <plurals name="analyzer_empty_folders">
+        <item quantity="one">Boş Klasörler (%1$d)</item>
+        <item quantity="other">Boş Klasörler (%1$d)</item>
+    </plurals>
+</resources>

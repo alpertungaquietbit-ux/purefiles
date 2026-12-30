@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <plurals name="items_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="dialog_delete_message">
+        <item quantity="one">Are you sure you want to permanently delete %1$d item?</item>
+        <item quantity="other">Are you sure you want to permanently delete %1$d items?</item>
+    </plurals>
+    <plurals name="analyzer_empty_folders">
+        <item quantity="one">Empty Folders (%1$d)</item>
+        <item quantity="other">Empty Folders (%1$d)</item>
+    </plurals>
+</resources>
