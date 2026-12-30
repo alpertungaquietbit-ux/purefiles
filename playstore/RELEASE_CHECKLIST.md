@@ -84,7 +84,7 @@ Prepare the following graphic assets (zero fake device alerts, clean real UI):
 
 ## 6. Play Console Compliance Submission Steps
 
-1. Host `playstore/PRIVACY_POLICY.md` on a public HTTPS URL (e.g., GitHub Pages or `https://quietbit.studio/purefiles/privacy`) and paste the URL into **App content → Privacy policy**.
+1. Enable **GitHub Pages** (`Settings → Pages → Branch: main / (root)`) on `alpertungaquietbit-ux/purefiles-privacy` and paste the live HTTPS URL `https://alpertungaquietbit-ux.github.io/purefiles-privacy/` into **Play Console → App content → Privacy policy**.
 2. Complete **Data safety** & **Advertising ID** using `playstore/DATA_SAFETY_GUIDE.md`.
 3. Complete **All files access (`MANAGE_EXTERNAL_STORAGE`)** using `playstore/ALL_FILES_ACCESS_DECLARATION.md` + attach the 30s walkthrough video.
 4. Paste Turkish (`tr-TR`) and English (`en-US`) store listings from `STORE_LISTING_TR.md` and `STORE_LISTING_EN.md`.
